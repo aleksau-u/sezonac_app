@@ -1,0 +1,33 @@
+export const BRAND = {
+  name: 'Sezonac',
+  domain: 'sezonac.app',
+  url: 'https://sezonac.app',
+  tagline: 'Provjereni sezonski poslovi u Hrvatskoj — bez posrednika.',
+  seasonYear: '2027',
+  email: 'podrska@sezonac.app',
+  supportPhone: '+385 91 555 0140',
+  supportWhatsApp: '+385915550140',
+  supportViber: '+385915550140',
+  // DEMO ONLY: Lokalni PIN za pregled /admin panela. Prije komercijalnog lansiranja obavezno zamijeniti sa Supabase Auth.
+  adminDemoPin: '2027',
+  socials: {
+    instagram: 'https://instagram.com/sezonac.app',
+    facebook: 'https://facebook.com/sezonac.app',
+    tiktok: 'https://tiktok.com/@sezonac.app',
+  },
+  storageKeys: {
+    jobsStore: 'sezonac_jobs_store_v1',
+    workersStore: 'sezonac_workers_store_v1',
+    jobReports: 'sezonac_job_reports_v1',
+    customJobs: 'sezonac_custom_jobs_v1',
+    customWorkers: 'sezonac_custom_workers_v1',
+    savedJobs: 'sezonac_saved_jobs_v1',
+    jobAlerts: 'sezonac_job_alerts_v1',
+    contactMessages: 'sezonac_contact_messages_v1',
+    installDismissed: 'sezonac_install_dismissed_v1',
+    guideChecklist: 'sezonac_guide_checklist_v1',
+    departureChecklist: 'sezonac_departure_checklist',
+    employerNudgeDismissed: 'sezonac_employer_nudge_dismissed',
+    adminSession: 'sezonac_admin_unlocked_v1',
+  },
+} as const;

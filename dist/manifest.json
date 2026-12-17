@@ -1,0 +1,25 @@
+{
+  "name": "Sezonac — Sezonski poslovi u Hrvatskoj",
+  "short_name": "Sezonac",
+  "description": "Provjereni sezonski poslovi u Hrvatskoj sa jasnom neto platom, obezbijeđenim smještajem i direktnim kontaktom bez posrednika.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3EFE8",
+  "theme_color": "#0F2A3D",
+  "lang": "hr",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
